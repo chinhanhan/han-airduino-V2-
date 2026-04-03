@@ -1,0 +1,5 @@
+{
+  "name": "ESP8266 全球遥控面板",
+  "description": "基于 MQTT 协议的远程控制系统，支持全球范围内的舵机和电机控制。",
+  "requestFramePermissions": []
+}
